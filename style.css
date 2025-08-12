@@ -1,0 +1,47 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  align-items: center;
+  background-color: #d35757;
+  color: rgb(31, 1, 1);
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+}
+
+.main_container {
+  background-color: #fff;
+  box-shadow: 0 0 1px black;
+  padding: 2rem;
+  color: #000;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 2rem 0rem;
+}
+
+.inpt {
+  padding: 1rem;
+}
+
+button {
+  background: #000;
+  border: none;
+  color: white;
+  outline: none;
+  padding: 0.75em 1rem;
+}
+
+.output {
+  color: #dd0f0f;
+  font-size: 1.1rem;
+}
